@@ -1,0 +1,31 @@
+# Ignore virtual environments
+.venv/
+venv/
+
+# Ignore IDE & system files
+.idea/
+__pycache__/
+
+# Ignore environment variables
+.env
+
+# Byte-compiled / cache files
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore the HUNDREDS of temp resources
+temp/html/*
+temp/texts/*
+
+# Ignore temporary outputs
+output.mp3
+
+# Ignore the database (derick)
+*.sqlite3
+res/chroma_beepboop_db/chroma.sqlite3
+
+
+# Ignore task list (evan)
+todo
+requirements_must_have
